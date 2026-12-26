@@ -4,4 +4,4 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
-- [Catálogo do dashboard](Catalogo-do-dashboard)
+* [Catálogo do dashboard](Catalogo-do-dashboard)
